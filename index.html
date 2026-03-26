@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>صائد اليوزرات - إنستا برو</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>🎯 صائد اليوزرات</h1>
+        <p>إنستاغرام برو - توليد يوزرات ثلاثية ورباعية</p>
+        
+        <div class="settings">
+            <label>الأحرف المسموحة:</label>
+            <input type="text" id="chars" value="abcdefghijklmnopqrstuvwxyz0123456789">
+            
+            <label>عدد اليوزرات:</label>
+            <input type="number" id="count" value="50">
+            
+            <label>طول اليوزر:</label>
+            <select id="length">
+                <option value="3">3 أحرف</option>
+                <option value="4" selected>4 أحرف</option>
+                <option value="5">5 أحرف</option>
+            </select>
+            
+            <button onclick="generate()">🚀 توليد وفحص</button>
+        </div>
+        
+        <div id="results">
+            <h3>النتائج:</h3>
+            <div id="usernames-list"></div>
+        </div>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
